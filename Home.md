@@ -13,6 +13,9 @@ At blive fortrolig med projektet, samt udvide dennes problemstilling til egne be
 Udvidelse af programspecifikation på baggrund af kravspecifikationen.
 verb/noun-analyse af programspecifikation.
 Udarbejdelse af CRC-kort.
+### Verb/noun-analyse
+
+### CRC-kort
 
 
 
