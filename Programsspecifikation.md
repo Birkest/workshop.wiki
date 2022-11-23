@@ -11,6 +11,7 @@ Det skal være muligt at tilføje og fjerne sensorer og aktuatorer fra en bygnin
 
 # Kravspecifikation
 KravID Navn
+
 -Beskrivelse
 
 F01 Tilføjelse af bygning
