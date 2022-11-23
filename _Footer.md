@@ -1,0 +1,1 @@
+udviklerne af programmet: Brik Cecilie Anne-Sofie Stephanie.
