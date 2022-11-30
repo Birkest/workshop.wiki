@@ -17,7 +17,7 @@ Udarbejdelse af CRC-kort.
 At bryde et større problem op i klassestruktur.
 
 Klassediagram:
-![flashbang](https://imgur.com/a/gj6qLkH)
+![flashbang](https://i.imgur.com/jN66ffh.png)
 
 ### CRC-kort
 Class-Responsibility-Collaborators -kort.
