@@ -14,8 +14,10 @@ Udvidelse af programspecifikation på baggrund af kravspecifikationen.
 verb/noun-analyse af programspecifikation.
 Udarbejdelse af CRC-kort.
 ### Verb/noun-analyse
+At bryde et større problem op i klassestruktur.
 
 ### CRC-kort
+Class-Responsibility-Collaborators -kort.
 
 ## Sprint 3
 At kunne gøre overvejelser om mulige afvigelser fra specifikationen, og gøre rede for disse.
