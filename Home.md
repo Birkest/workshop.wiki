@@ -17,6 +17,13 @@ Udarbejdelse af CRC-kort.
 
 ### CRC-kort
 
+## Sprint 3
+At kunne gøre overvejelser om mulige afvigelser fra specifikationen, og gøre rede for disse.
+Endvidere implementering af forberedt arkitektur.
+### Sammenligning af UML-diagrammer
+
+### Endeligt UML-diagram for egent implementering.
+
 
 
 
