@@ -16,6 +16,9 @@ Udarbejdelse af CRC-kort.
 ### Verb/noun-analyse
 At bryde et større problem op i klassestruktur.
 
+Klassediagram:
+![flashbang](https://imgur.com/a/gj6qLkH)
+
 ### CRC-kort
 Class-Responsibility-Collaborators -kort.
 
